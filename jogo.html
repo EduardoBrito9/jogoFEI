@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Rota do Entregador | Jogo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <a href="index.html">Página Principal</a>
+            <a href="jogo.html">Jogar</a>
+            <a href="desenvolvedores.html">Desenvolvedores</a>
+        </nav>
+    </header>
+    <main class="container">
+        <h1>A Rota do Entregador</h1>
+
+        <div class="game-area">
+            <canvas id="gameCanvas" width="500" height="500"></canvas>
+
+            <div class="game-info">
+                <h2>Como Jogar</h2>
+                <p>Guia:</p>
+                <ul>
+                    <li>Combustível Inicial: 54</li>
+                    <li>Consumo Padrão: 2 por movimento</li>
+                    <li>Lama: Consome 5 de combustível!</li>
+                    <li>Comandos -> W, A, S, D ou Setas.</li>
+                </ul>
+
+                <button id="startButton">Iniciar Jogo</button>
+
+                <div id="hud">
+                    <p>Combustível: <span id="fuelCount">54</span></p>
+                    <p>Status: <span id="statusMessage">Aguardando...</span></p>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <script src="js/Mapa.js"></script>
+    <script src="js/Veiculo.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
